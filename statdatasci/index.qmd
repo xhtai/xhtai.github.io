@@ -36,46 +36,46 @@ There will sometimes be additional (optional) reading from:
 
 ### Week 1: Introduction, overview of data types
 - Tue Jan 5: Introduction and R Basics
-  - Notes: [Lecture 1](https://xhtai.github.io/statdatasci/lectures/lecture1/lecture1.html)
+  - Notes: [Lecture 1](https://xhtai.github.io/statdatasci/lectures/lecture1/lecture1_W27.html)
   - Reading:
     - R for Data Science Chapters 1, 28
  
 - Thu Jan 7: Overview of data types and data structures, vectors
-  - Notes: [Lecture 2](https://xhtai.github.io/statdatasci/lectures/lecture2/lecture2.html)
+  - Notes: [Lecture 2](https://xhtai.github.io/statdatasci/lectures/lecture2/lecture2_W27.html)
   - Reading:
     - R for Data Science Chapter 2
     - Additional reading: Matloff Chapters 2, 3
  
 <!-- ### Week 2: Arrays, matrices, lists, data frames -->
 <!-- - Tue Jan 12: Arrays, matrices, lists -->
-<!--   - Notes: [Lecture 3](https://xhtai.github.io/statdatasci/lectures/lecture3/lecture3.html) -->
+<!--   - Notes: [Lecture 3](https://xhtai.github.io/statdatasci/lectures/lecture3/lecture3_W27.html) -->
 <!--   - Reading: -->
 <!--     - Additional reading: Matloff Chapters 3, 4 -->
 
 <!-- - Thu Jan 14: Data frames, exploratory data analysis -->
-<!--   - Notes: [Lecture 4](https://xhtai.github.io/statdatasci/lectures/lecture4/lecture4.html) -->
+<!--   - Notes: [Lecture 4](https://xhtai.github.io/statdatasci/lectures/lecture4/lecture4_W27.html) -->
 <!--   - Reading: -->
 <!--     - R for Data Science Chapter 3 -->
 <!--     - Additional reading: Matloff Chapter 5 -->
-<!--   - Homework 1: [Html](https://xhtai.github.io/statdatasci/homework/homework1/HW1.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework1/HW1.qmd) -->
+<!--   - Homework 1: [Html](https://xhtai.github.io/statdatasci/homework/homework1/HW1_W27.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework1/HW1_W27.qmd) -->
 
 <!-- ### Week 3: Data manipulation and visualization tools -->
 <!-- - Tue Jan 19: Data manipulation tools -->
-<!--   - Notes: [Lecture 5](https://xhtai.github.io/statdatasci/lectures/lecture5/lecture5.html) -->
-<!--     - [Hotels data](https://github.com/xhtai/xhtai.github.io/blob/master/statdatasci/lectures/lecture6/data/hotels.csv) -->
+<!--   - Notes: [Lecture 5](https://xhtai.github.io/statdatasci/lectures/lecture5/lecture5_W27.html) -->
+<!--     - [Hotels data](https://github.com/xhtai/xhtai.github.io/blob/master/statdatasci/lectures/lecture5_W27/data/hotels.csv) -->
 <!--   - Reading: -->
 <!--     - R for Data Science Chapter 3 -->
 
 <!-- - Thu Jan 21: Data visualization tools -->
-<!--   - Notes: [Lecture 6](https://xhtai.github.io/statdatasci/lectures/lecture6/lecture6.html) -->
+<!--   - Notes: [Lecture 6](https://xhtai.github.io/statdatasci/lectures/lecture6/lecture6_W27.html) -->
 <!--   - Reading: -->
 <!--     - R for Data Science Chapter 1 -->
 <!--     - Open Intro Statistics Chapter 1 -->
-<!--   - Homework 2: [Html](https://xhtai.github.io/statdatasci/homework/homework2/HW2.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework2/HW2.qmd) -->
+<!--   - Homework 2: [Html](https://xhtai.github.io/statdatasci/homework/homework2/HW2_W27.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework2/HW2_W27.qmd) -->
 
 <!-- ### Week 4: Descriptive statistics -->
 <!-- - Tue Jan 26: Descriptive statistics -->
-<!--   - Notes: [Lecture 7](https://xhtai.github.io/statdatasci/lectures/lecture7/lecture7.html) -->
+<!--   - Notes: [Lecture 7](https://xhtai.github.io/statdatasci/lectures/lecture7/lecture7_W27.html) -->
 <!--   - Reading: -->
 <!--     - Open Intro Statistics Chapter 1 -->
 
@@ -83,42 +83,42 @@ There will sometimes be additional (optional) reading from:
 
 <!-- ### Week 5: Numerical and categorical data -->
 <!-- - Tue Feb 2: Describing numerical distributions -->
-<!--   - Notes: [Lecture 8](https://xhtai.github.io/statdatasci/lectures/lecture8/lecture8.html) -->
+<!--   - Notes: [Lecture 8](https://xhtai.github.io/statdatasci/lectures/lecture8/lecture8_W27.html) -->
 <!--   - Reading: -->
 <!--     - Open Intro Statistics Chapter 2 -->
 <!--     - R for Data Science Chapter 10 -->
 
 <!-- - Thu Feb 4: Numerical and categorical data -->
-<!--   - Notes: [Lecture 9](https://xhtai.github.io/statdatasci/lectures/lecture9/lecture9.html) -->
-<!--   - Homework 3: [Html](https://xhtai.github.io/statdatasci/homework/homework3/HW3.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework3/HW3.qmd) -->
+<!--   - Notes: [Lecture 9](https://xhtai.github.io/statdatasci/lectures/lecture9/lecture9_W27.html) -->
+<!--   - Homework 3: [Html](https://xhtai.github.io/statdatasci/homework/homework3/HW3_W27.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework3/HW3_W27.qmd) -->
 
 <!-- ### Week 6: Probability -->
 <!-- - Tue Feb 9: Introduction to probability; conditional, marginal and joint probability -->
-<!--   - Notes: [Lecture 10](https://xhtai.github.io/statdatasci/lectures/lecture10/lecture10.html) -->
+<!--   - Notes: [Lecture 10](https://xhtai.github.io/statdatasci/lectures/lecture10/lecture10_W27.html) -->
 <!--   - Reading: -->
 <!--     - Open Intro Statistics Chapters 3.1, 3.2 -->
 
 <!-- - Thu Feb 11: Bayes' Theorem; random variables -->
-<!--   - Notes: [Lecture 11](https://xhtai.github.io/statdatasci/lectures/lecture11/lecture11.html) -->
+<!--   - Notes: [Lecture 11](https://xhtai.github.io/statdatasci/lectures/lecture11/lecture11_W27.html) -->
 <!--   - Reading: -->
 <!--     - Open Intro Statistics Chapter 3.4 -->
-<!--   - Homework 4: [Html](https://xhtai.github.io/statdatasci/homework/homework4/HW4.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework4/HW4.qmd) -->
+<!--   - Homework 4: [Html](https://xhtai.github.io/statdatasci/homework/homework4/HW4_W27.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework4/HW4_W27.qmd) -->
 
 <!-- ### Week 7: Common distributions -->
 <!-- - Tue Feb 16: Continuous random variables, Bernoulli and binomial distributions -->
-<!--   - Notes: [Lecture 12](https://xhtai.github.io/statdatasci/lectures/lecture12/lecture12.html) -->
+<!--   - Notes: [Lecture 12](https://xhtai.github.io/statdatasci/lectures/lecture12/lecture12_W27.html) -->
 <!--   - Reading: -->
 <!--     - Open Intro Statistics Chapters 3.5, 4.3 -->
 
 <!-- - Thu Feb 18: Binomial and Poisson distributions -->
-<!--   - Notes: [Lecture 13](https://xhtai.github.io/statdatasci/lectures/lecture13/lecture13.html) -->
+<!--   - Notes: [Lecture 13](https://xhtai.github.io/statdatasci/lectures/lecture13/lecture13_W27.html) -->
 <!--   - Reading: -->
 <!--     - Open Intro Statistics Chapters 4.3, 4.5 -->
-<!--   - Homework 5: [Html](https://xhtai.github.io/statdatasci/homework/homework5/HW5.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework5/HW5.qmd) -->
+<!--   - Homework 5: [Html](https://xhtai.github.io/statdatasci/homework/homework5/HW5_W27.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework5/HW5_W27.qmd) -->
 
 <!-- ### Week 8: Normal distribution -->
 <!-- - Tue Feb 23: Normal distribution -->
-<!--   - Notes: [Lecture 14](https://xhtai.github.io/statdatasci/lectures/lecture14/lecture14.html) -->
+<!--   - Notes: [Lecture 14](https://xhtai.github.io/statdatasci/lectures/lecture14/lecture14_W27.html) -->
 <!--   - Reading: -->
 <!--     - Open Intro Statistics Chapter 4.1 -->
 
@@ -126,22 +126,22 @@ There will sometimes be additional (optional) reading from:
 
 <!-- ### Week 9: Sampling distributions, confidence intervals -->
 <!-- - Tue Mar 2: Sampling distributions, sample proportion -->
-<!--   - Notes: [Lecture 15](https://xhtai.github.io/statdatasci/lectures/lecture15/lecture15.html) -->
+<!--   - Notes: [Lecture 15](https://xhtai.github.io/statdatasci/lectures/lecture15/lecture15_W27.html) -->
 <!--   - Reading: -->
 <!--     - Open Intro Statistics Chapters 5.1, 5.2 -->
 
 <!-- - Thu Mar 4: Confidence intervals for population mean and proportion -->
-<!--   - Notes: [Lecture 16](https://xhtai.github.io/statdatasci/lectures/lecture16/lecture16.html) -->
+<!--   - Notes: [Lecture 16](https://xhtai.github.io/statdatasci/lectures/lecture16/lecture16_W27.html) -->
 <!--   - Reading: -->
 <!--     - Open Intro Statistics Chapter 7.1.1-7.1.4 -->
-<!--   - Homework 6: [Html](https://xhtai.github.io/statdatasci/homework/homework6/HW6.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework6/HW6.qmd) -->
+<!--   - Homework 6: [Html](https://xhtai.github.io/statdatasci/homework/homework6/HW6_W27.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework6/HW6_W27.qmd) -->
 
 <!-- ### Week 10: Hypothesis testing -->
 <!-- - Tue Mar 9: Hypothesis testing for population mean and proportion -->
-<!--   - Notes: [Lecture 17](https://xhtai.github.io/statdatasci/lectures/lecture17/lecture17.html) -->
+<!--   - Notes: [Lecture 17](https://xhtai.github.io/statdatasci/lectures/lecture17/lecture17_W27.html) -->
 <!--   - Reading: -->
 <!--     - Open Intro Statistics Chapters 5.3, 6.1 -->
-<!--   - Homework 7: [Html](https://xhtai.github.io/statdatasci/homework/homework7/HW7.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework7/HW7.qmd) -->
+<!--   - Homework 7: [Html](https://xhtai.github.io/statdatasci/homework/homework7/HW7_W27.html) [qmd](https://xhtai.github.io/statdatasci/homework/homework7/HW7.qmd) -->
 
 <!-- - Thu Mar 11: Confidence intervals and one-sided tests -->
-<!--   - Notes: [Lecture 18](https://xhtai.github.io/statdatasci/lectures/lecture18/lecture18.html) -->
+<!--   - Notes: [Lecture 18](https://xhtai.github.io/statdatasci/lectures/lecture18/lecture18_W27.html) -->
